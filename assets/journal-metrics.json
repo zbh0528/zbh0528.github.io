@@ -1,7 +1,16 @@
 {
   "policy": "jcr_release_year_matches_publication_year",
-  "verified_on": "2026-11-18",
+  "verified_on": "2026-12-21",
   "records": [
+    {
+      "journal": "Knowledge-Based Systems",
+      "data_year": 2025,
+      "release_year": 2026,
+      "value": 8.0,
+      "status": "verified",
+      "source": "https://www.iit.comillas.edu/publicacion/info_revista/en/783/knowledge-based-systems",
+      "source_label": "Comillas"
+    },
     {
       "journal": "Energies",
       "data_year": 2025,
